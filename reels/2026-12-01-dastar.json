@@ -1,24 +1,24 @@
 {
  "status": "ready",
  "title": "Sikh dastar kyun sajaate hain? Kabhi sirf rajaon ka taaj",
- "ig_caption": "Kabhi sirf rajaon ka taaj, aaj har Sikh ki shaan: dastar. Izzat, barabari aur himmat ki nishaani! Sikh dastar kyun sajaate hain? Share karo har Sikh tak.\n\n#trending #viral #fyp #foryou #explore #reels #waheguru #sikh #khalsa #dastar #sikhi #punjab #gurbani #turban",
+ "ig_caption": "Dastar sirf pehchaan nahi, izzat, barabari aur himmat ka taaj hai. 👑💙 Sikh dastar kyun sajaate hain? Iske peeche ki kahani jaaniye. 🙏\n\nApne us dost ko share karo jo apni dastar par maan karta hai! 🦁\n\n#dastar #waheguru #sikh #khalsa #sikhi #punjab #SikhHistory #SikhPride #trending #viral #fyp #foryou #explore #reels",
  "yt_title": "Sikh dastar kyun sajaate hain? 👑 #shorts #trending #viral #fyp #waheguru",
  "yt_description": "Kaha jaata hai, dastar kabhi sirf rajaon ka taaj thi. Guru Hargobind Sahib ji ne seli topi ki jagah dastar sajai, aur Khalsa ke Vaisakhi 1699 se yeh har Sikh ki izzat, barabari aur himmat ki nishaani hai.\nSikh dastar kyun sajaate hain? Har Sikh tak pahunchao.\n#shorts #trending #viral #fyp #foryou #waheguru #sikh #khalsa #dastar #sikhi #punjab",
  "hashtags": [
+  "#dastar",
+  "#waheguru",
+  "#sikh",
+  "#khalsa",
+  "#sikhi",
+  "#punjab",
+  "#SikhHistory",
+  "#SikhPride",
   "#trending",
   "#viral",
   "#fyp",
   "#foryou",
   "#explore",
-  "#reels",
-  "#waheguru",
-  "#sikh",
-  "#khalsa",
-  "#dastar",
-  "#sikhi",
-  "#punjab",
-  "#gurbani",
-  "#turban"
+  "#reels"
  ],
  "sources": [
   "https://en.wikipedia.org/wiki/Dastar",
@@ -34,6 +34,11 @@
   {
    "id": 15,
    "text": "change the script feels incomplete, and also its very fast paced, not understandable at once, do the required changes and save it in your learnings."
+  },
+  {
+   "id": 19,
+   "text": "[owner caption] Dastar sirf pehchaan nahi, izzat, barabari aur himmat ka taaj hai. 👑💙 Sikh dastar kyun sajaate hain? Iske peeche ki kahani jaaniye. 🙏\n\nApne us dost ko share karo jo apni dastar par maan karta hai! 🦁 #dastar #waheguru #sikh #khalsa #sikhi #punjab #SikhHistory #SikhPride #trending #viral #fyp #foryou #explore #reels",
+   "handled": "ig_caption + hashtags replaced with owner's text"
   }
  ]
 }
